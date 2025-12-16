@@ -1,0 +1,22 @@
+# Node
+node_modules/
+
+# Environment files
+server/.env
+.env
+
+# Dist/build
+dist/
+build/
+
+# Docker
+docker-compose.override.yml
+.env.local
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
